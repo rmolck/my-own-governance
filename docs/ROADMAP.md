@@ -4,9 +4,8 @@ This is informative direction, not operational state. Current checkpoint state b
 
 ## Now
 
-- Implement the bounded deterministic consumer synchronization tooling admitted as
-  GOV-015, preserving the reviewed GOV-013 contract without mutating any real
-  consumer repository.
+- GOV-015 delivered the bounded deterministic consumer synchronization tooling
+  for the reviewed GOV-013 contract ([implementation PR #31](https://github.com/rmolck/my-own-governance/pull/31)).
 
 ## Next
 
